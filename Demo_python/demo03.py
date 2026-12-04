@@ -14,7 +14,7 @@ x = np.arange(-20, 20, 0.1)
 f = 3/2
 
 # borne maximale de la somme sur n
-ordre_max = 10000
+ordre_max = 100
 
 # on calcule la somme pour n=1..ordre_max
 for n in range(1, ordre_max):

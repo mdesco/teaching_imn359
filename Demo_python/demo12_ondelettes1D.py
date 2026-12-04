@@ -129,3 +129,4 @@ for j in np.arange(JMax):
     plt.plot(f1)
     plt.show()
     k = k+1
+

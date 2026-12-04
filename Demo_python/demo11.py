@@ -133,7 +133,7 @@ plt.show()
 ##################
 # Approximations #
 ##################
-cut = 100
+cut = 200
 fw_a = np.zeros((fw.shape[0],))
 fw_a[0:cut] = fw[0:cut]
 
