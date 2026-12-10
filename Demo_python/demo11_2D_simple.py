@@ -28,7 +28,7 @@ plt.imshow(A, cmap='gray')
 plt.colorbar()
 plt.show()
 
-plot_wavelet(A, Jmin=0)
+plot_wavelet(A, Jmin=2)
 plt.show()
 
 
